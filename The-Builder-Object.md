@@ -1,0 +1,1 @@
+If you wish to customise which HTTP client the SDK is using
